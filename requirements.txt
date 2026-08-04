@@ -1,0 +1,6 @@
+pytest>=8.0.0
+requests>=2.31.0
+
+# Only needed once you switch on a real ANTHROPIC_API_KEY.
+# Safe to leave installed either way (it's just unused in mock mode).
+anthropic>=0.40.0
